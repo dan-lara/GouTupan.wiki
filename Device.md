@@ -17,9 +17,67 @@ Il présente une résistance partielle à l'eau, suffisante pour faire face aux 
 
 [[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/MCU.jpg|alt=MCU]]
 
-## Capteur “champignon”  
-Regroupe plusieurs capteurs de température, d'humidité et de gaz. Il est destiné à être placé aux points de mesure cibles.  
-Pour répondre au besoin du biomimétisme et aux exigences d'un environnement de serre avec arrosage fréquent, son boîtier a été conçu en forme de champignon, avec l'ensemble des capteurs positionnés sous le chapeau supérieur. Cette disposition protège les composants tout en assurant une bonne intégration visuelle. Cependant, pour garantir la précision des mesures, le boîtier n'est pas entièrement scellé. Il est donc recommandé **d'éviter tout arrosage par le dessous** afin d'éviter une pénétration d'eau indésirable.
+## 🍄 Maison capteur champignon
+
+La **maison capteur champignon** est un boîtier regroupant plusieurs capteurs environnementaux (température, humidité, gaz...) destiné à être placé aux points clés de la serre.
+
+---
+
+### 🌿 Un design biomimétique et dissuasion passive par nudge
+
+Inspiré de la forme d’un **champignon vénéneux**, ce choix de design répond à plusieurs objectifs :
+
+- ✅ **Intégration naturelle** dans un environnement végétalisé (biomimétisme),
+- 🎯 **Nudge comportemental** : son apparence dissuade instinctivement la manipulation par les usagers non avertis,
+- 🛡️ **Protection passive** contre les chocs ou interactions non souhaitées.
+
+---
+
+### 🧠 Une architecture pensée pour la **précision des mesures**
+
+Le positionnement des capteurs **sous le chapeau** du champignon a été soigneusement réfléchi :
+
+- 💧 **Protection contre la pluie** : les capteurs sont protégés des gouttes directes et de l’arrosage vertical.
+- 🌫️ **Gestion de la condensation** : leur emplacement au plafond du chapeau empêche l’accumulation ou la chute de gouttelettes.
+- 🌬️ **Ventilation naturelle optimisée** : l’orientation vers le bas limite la stagnation de molécules autour des capteurs, assurant une lecture plus précise.
+- 🌡️ **Prévention de la surchauffe** : en étant placés à l’ombre du chapeau, les capteurs ne subissent pas l’effet de serre ni les rayonnements directs du soleil, ce qui garantit des relevés plus fiables.
+
+---
+
+### 🔌 Optimisation du câblage et robustesse
+
+Afin de limiter le nombre de câbles sortant du module, un **mini PCB interne** fait office de **hub de capteurs**, ce qui permet :
+
+- 🧵 L'utilisation d’un **seul câble principal** pour l’ensemble des capteurs,
+- 🛠️ Une **meilleure robustesse** du boîtier grâce à un renforcement ciblé sur un seul point de sortie,
+- 🚫 La réduction des risques d’arrachement ou d’usure prématurée des multiples câbles.
+
+[[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/PCB_hub.png|alt=Hub_PCB]]
+
+---
+
+### 🧲 Maintenance facilitée
+
+Le **chapeau du champignon est amovible**, maintenu par un système de **fixation magnétique** :
+
+- 🔧 Accès facile aux composants internes pour le **débogage** ou les ajustements,
+- 📦 **Transport simplifié** du module,
+- 🔄 Remplacements ou évolutions techniques facilités sans démonter l’ensemble.
+
+---
+
+### 🧱 Fabrication 3D & traitement de surface
+
+Pour une production accessible et reproductible :
+
+- 🖨️ Le boîtier a été entièrement **conçu en impression 3D**,
+- 🧪 Il a été **traité avec une solution siliconée** afin de boucher les micro-porosités internes du plastique,
+- 💦 Une **vaporisation de spray imperméabilisant** a été appliquée pour résister à l’humidité et aux projections d’eau,
+- ☀️ Enfin, un **revêtement résistant aux UV** a été ajouté afin de garantir la durabilité du module en extérieur.
+
+---
+
+👉 En résumé, la **maison capteur champignon** est un dispositif à la fois technique, ergonomique et durable. Elle combine **intégration esthétique, fiabilité des mesures et facilité de maintenance**, tout en restant simple à produire et déployer dans un environnement de serre.
 
 [[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/Mushroom.jpg|alt=Mushroom]]
 [[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/Image of a mushroom's internal sensors.jpg|alt=Mushroom's internal sensors]]
