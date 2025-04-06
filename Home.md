@@ -22,7 +22,7 @@ et utilise un **microcontrôleur MKR WAN 1310** pour transmettre les information
 ## 🔧 Technologies utilisées
 
 - **Microcontrôleur** : **MKR WAN 1310**
-- **Capteurs** : SCD30 (**CO₂, température, humidité**), capteurs de sol (**humidité, température, NPK**), Adafruit TCS34725(**Couleur, intensité lumineuse**)
+- **Capteurs** : SCD30 (**CO₂, température, humidité**), capteurs de sol (**humidité, température, NPK**), Adafruit TCS34725(**Couleur, intensité lumineuse**), etc.
 - **Communication** : **LoRaWAN**
 - **Alimentation** : **Panneaux solaires + batterie rechargeable**
 - **Développement web** : **Interface interactive pour consulter les données**
