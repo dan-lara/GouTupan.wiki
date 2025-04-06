@@ -36,7 +36,7 @@ Fournit l'énergie nécessaire au fonctionnement du dispositif.  Il doit être p
 ## Activation  
 Une fois tous les éléments installés, il suffit d'**activer l'interrupteur latéral** situé sur le boîtier MCU.  Les paramètres ayant été **préconfigurés avant la livraison**, l'appareil commence automatiquement à collecter et transmettre les données.  Les valeurs mesurées sont alors consultables à la fois sur l'écran à encre électronique et sur la plateforme web dédiée.
 
-Afin d'assurer un compromis optimal entre la réactivité des données et la durée de vie de la batterie, le dispositif effectue un cycle de mesure et de transmission \textbf{toutes les trois minutes}.
+Afin d'assurer un compromis optimal entre la réactivité des données et la durée de vie de la batterie, le dispositif effectue un cycle de mesure et de transmission **toutes les trois minutes**.
 
 Vous pouvez visualiser les données en temps réel sur l'écran situé sur le couvercle du boîtier MCU ou sur notre site Web. Il est recommandé de les consulter sur le site Web, car vous pouvez non seulement afficher les données actuelles en temps réel sur le site Web, mais également interroger les données historiques.
 
