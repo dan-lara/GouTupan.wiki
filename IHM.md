@@ -37,7 +37,7 @@ Vous trouverez ci-dessous une visualisation en temps réel des différentes donn
 
 ---
 
-# L'écran E-ink
+# E-ink
 
 L'écran local affiche le nom du projet et l'URL du site de suivi. En raison de la taille limitée, seules les données essentielles sont présentées :
 
