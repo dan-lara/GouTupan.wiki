@@ -9,6 +9,8 @@ Le système est composé de quatre modules principaux :
 - **Ensemble de capteurs de température et d'humidité du sol** ;  
 - **Panneau solaire** : Assurant l'alimentation du système.  
 
+[[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/Installation.jpg|alt=Installation location photo]]
+
 ## Boîtier MCU  
 Intègre une carte MKR WAN 1310, un circuit de gestion d'alimentation, un capteur de luminosité et un écran à encre électronique.  
 Il présente une résistance partielle à l'eau, suffisante pour faire face aux éclaboussures et à l'humidité ambiante, mais il n'est pas conçu pour résister à une immersion prolongée. Étant donné que le capteur de luminosité nécessite une exposition directe à la lumière ambiante, le boîtier doit être installé dans un endroit non inondable et bien exposé.
