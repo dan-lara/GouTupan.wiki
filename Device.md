@@ -15,7 +15,7 @@ Le système est composé de quatre modules principaux :
 Intègre une carte MKR WAN 1310, un circuit de gestion d'alimentation, un capteur de luminosité et un écran à encre électronique.  
 Il présente une résistance partielle à l'eau, suffisante pour faire face aux éclaboussures et à l'humidité ambiante, mais il n'est pas conçu pour résister à une immersion prolongée. Étant donné que le capteur de luminosité nécessite une exposition directe à la lumière ambiante, le boîtier doit être installé dans un endroit non inondable et bien exposé.
 
-[MCU.jpg](https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/MCU.jpg)
+[[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/MCU.jpg|alt=MCU]]
 
 ## Capteur “champignon”  
 Regroupe plusieurs capteurs de température, d'humidité et de gaz. Il est destiné à être placé aux points de mesure cibles.  
