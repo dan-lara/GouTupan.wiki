@@ -11,21 +11,26 @@ Le système est composé de quatre modules principaux :
 
 ## Boîtier MCU  
 Intègre une carte MKR WAN 1310, un circuit de gestion d'alimentation, un capteur de luminosité et un écran à encre électronique.  
-**Installation** : Positionné dans un endroit non inondable et bien exposé à la lumière.  
+Il présente une résistance partielle à l'eau, suffisante pour faire face aux éclaboussures et à l'humidité ambiante, mais il n'est pas conçu pour résister à une immersion prolongée. Étant donné que le capteur de luminosité nécessite une exposition directe à la lumière ambiante, le boîtier doit être installé dans un endroit non inondable et bien exposé.
 
 ## Capteur “champignon”  
-Regroupe des capteurs de température, d'humidité et de gaz. Placé aux points de mesure cibles.  
-**Attention** : Éviter tout arrosage par le dessous pour prévenir la pénétration d'eau.  
+Regroupe plusieurs capteurs de température, d'humidité et de gaz. Il est destiné à être placé aux points de mesure cibles.  
+Pour répondre aux exigences d'un environnement de serre avec arrosage fréquent, son boîtier a été conçu en forme de champignon, avec l'ensemble des capteurs positionnés sous le chapeau supérieur. Cette disposition protège les composants tout en assurant une bonne intégration visuelle. Cependant, pour garantir la précision des mesures, le boîtier n'est pas entièrement scellé. Il est donc recommandé **d'éviter tout arrosage par le dessous** afin d'éviter une pénétration d'eau indésirable.
+
 
 ## Capteurs du sol  
+Se compose de deux sondes distinctes :
 - **Capteur compact** : Mesure en surface (10 cm de profondeur) ;  
 - **Sonde longue** : Forme cylindrique (50 cm), pour mesures en profondeur.  
 
 ## Panneau solaire  
-**Installation** : Positionné dans un endroit ensoleillé, en hauteur pour éviter l'accumulation d'eau.  
+Fournit l'énergie nécessaire au fonctionnement du dispositif.  Il doit être positionné dans un endroit bénéficiant d'un maximum d'ensoleillement, à la fois en durée et en intensité. Comme le boîtier principal, il est conçu pour résister aux projections d'eau, mais pas à une immersion prolongée. Il convient donc de l'installer en hauteur, à l'écart des zones basses sujettes à l'accumulation d'eau.
+
 
 ## Activation  
-Activez l'**interrupteur latéral** sur le boîtier MCU. Les données sont transmises toutes les **3 minutes**.  
+Une fois tous les éléments installés, il suffit d'**activer l'interrupteur latéral** situé sur le boîtier MCU.  Les paramètres ayant été **préconfigurés avant la livraison**, l'appareil commence automatiquement à collecter et transmettre les données.  Les valeurs mesurées sont alors consultables à la fois sur l'écran à encre électronique et sur la plateforme web dédiée.
+
+Afin d'assurer un compromis optimal entre la réactivité des données et la durée de vie de la batterie, le dispositif effectue un cycle de mesure et de transmission \textbf{toutes les trois minutes}.
 
 Vous pouvez visualiser les données en temps réel sur l'écran situé sur le couvercle du boîtier MCU ou sur notre site Web. Il est recommandé de les consulter sur le site Web, car vous pouvez non seulement afficher les données actuelles en temps réel sur le site Web, mais également interroger les données historiques.
 
