@@ -18,7 +18,7 @@ Il présente une résistance partielle à l'eau, suffisante pour faire face aux 
 [[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/MCU.jpg|alt=MCU]]
 
 ## Capteur “champignon”  
-Regroupe plusieurs capteurs de température, d'humidité et de gaz. Il est destiné à être placé aux points de mesure cibles.  
+Sur la base des principes de la bionique, nous avons conçu et réalisé cette installation intégrant divers capteurs et dotée d’une certaine étanchéité.Il regroupe plusieurs capteurs de température, d'humidité et de gaz. Il est destiné à être placé aux points de mesure cibles.  
 Pour répondre aux exigences d'un environnement de serre avec arrosage fréquent, son boîtier a été conçu en forme de champignon, avec l'ensemble des capteurs positionnés sous le chapeau supérieur. Cette disposition protège les composants tout en assurant une bonne intégration visuelle. Cependant, pour garantir la précision des mesures, le boîtier n'est pas entièrement scellé. Il est donc recommandé **d'éviter tout arrosage par le dessous** afin d'éviter une pénétration d'eau indésirable.
 
 [[https://github.com/dan-lara/GouTupan/blob/wiki_branch/Images/Mushroom.jpg|alt=Mushroom]]
