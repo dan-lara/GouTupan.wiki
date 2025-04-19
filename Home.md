@@ -75,7 +75,7 @@ L'ensemble fonctionne en totale autonomie grâce à une alimentation solaire ave
 Ce wiki sert de documentation complète et évolutive pour tout contributeur ou utilisateur du système.
 
 Pages disponibles :
-➤ **[Device](./Device.md)** : Composants matériels, schémas, branchements, choix techniques  
+➤ **[Device](./Device)** : Composants matériels, schémas, branchements, choix techniques  
 ➤ **[IHM](./IHM.md)** : Interface web, gestion des données, intégration visuelle
 
 À venir :
