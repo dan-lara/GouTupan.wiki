@@ -76,7 +76,7 @@ Ce wiki sert de documentation complète et évolutive pour tout contributeur ou 
 
 Pages disponibles :
 ➤ **[Device](./Device)** : Composants matériels, schémas, branchements, choix techniques  
-➤ **[IHM](./IHM.md)** : Interface web, gestion des données, intégration visuelle
+➤ **[IHM](./IHM)** : Interface web, gestion des données, intégration visuelle
 
 À venir :
 ➤ Guide d’installation complet (pas-à-pas)  
