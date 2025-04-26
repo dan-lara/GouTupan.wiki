@@ -117,3 +117,55 @@ et catégories de données dans la serre. Les données spécifiques du capteur s
 | **Capteur de gaz Grove 101020820** | Ammoniac (NH₃), <br>Monoxyde de carbone (CO), <br>Dioxyde d'azote (NO₂),<br>Propane (C₃H₈), <br>Butane (C₄H₁₀), <br>Méthane (CH₄), <br>Hydrogène (H₂), <br>Éthanol (C₂H₅OH)                      | NH₃ : 1–500 ppm,<br>CO : 5–5000 ppm,<br>NO₂ : 0,05–2 ppm,<br>Hydrocarbures : 500–10 000 ppm,<br>H₂ : 1–1000 ppm,<br>Éthanol : 1–500 ppm    |
 
 ---  
+# Autonomie 
+## Durée estimée : 8.38 jours
+▮▮▮▮▮▮▮▮▯▯ (Barre de progression visuelle)
+
+## ⚡ Puissance par phase
+
+PhaseIcôneConsommation
+
+- Acquisition📷439.9 mW
+
+- Envoi LoRa📡547.6 mW
+
+- Veille profonde😴390.8 mW
+
+## 📁 Données techniques
+[comsommation.zip](https://github.com/user-attachments/files/19921076/comsommation.zip)
+
+- Consommation/jour : 0.883 Wh
+
+- Capacité batterie : 7.4 Wh
+
+- Puissance moyenne : 36.81 mW
+
+## 📌 Source
+
+Calcul Python – capteurs alimentés en permanence
+
+---
+
+# 🌞 CALCULATION – Durée d'ensoleillement nécessaire
+
+
+
+Équation de base :  
+
+3.7V x 4000mAh = 5W x 80% x T  
+
+➡️ T = La durée d'ensoleillement effective par jour
+
+
+
+---
+
+
+
+## ✅ Résultat
+
+
+
+### T = 3.7h
+
+---
